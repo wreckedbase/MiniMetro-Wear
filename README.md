@@ -152,3 +152,9 @@ Fork the repo, branch off **`dev`** (`feat/*`, `fix/*`, `docs/*`), run `./gradle
 
 - Unit tests (`MetronomeClock`, haptics, swing, gap/ramp trainers): [MetronomeEngineTest.kt](app/src/test/java/com/metromini/wear/MetronomeEngineTest.kt)
 - On-device Wear OS Tile & Complication tests: [WearSurfaceVerificationTest.kt](app/src/androidTest/java/com/metromini/wear/WearSurfaceVerificationTest.kt)
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE).
