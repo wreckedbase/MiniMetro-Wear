@@ -1,0 +1,51 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.log
+*.hprof
+
+# Local machine & IDE configs (contain local SDK paths / personal settings)
+local.properties
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Signing keys, credentials & secrets — NEVER commit
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+google-services.json
+play-service-account*.json
+
+# Internal planning, design mockups, local docs, watch captures & release binaries
+TODO.md
+HANDOFF.md
+PLAN.md
+MOCKUPS.md
+THEME_PREVIEWS.md
+LOCAL_TESTING.md
+mockups/
+previews/watch6classic_*.png
+previews/personal_*
+previews/multi_*.png
+previews/emu_05_settings_dark.png
+releases/
+
+# OS junk
+.DS_Store
+Thumbs.db
